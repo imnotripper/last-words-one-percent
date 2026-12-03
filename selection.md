@@ -30,3 +30,6 @@ Gate: 1–200 chars, single line.
 Winner: #8 (66 chars). LLM second opinion not applicable: llm-duel.mjs is a
 calibration tool requiring an official_winner, and this competition is open
 with blind rounds.
+
+Verified by running main.ts: `wrote /output/entry.txt (66 chars)` — the file
+on disk reads back byte-identical to the line above.
